@@ -1,12 +1,12 @@
-Phase III Clinical Trial – Project Management Portfolio
+# Phase III Clinical Trial – Project Management Portfolio
 
-Project Overview
+# Project Overview
 
 This is a simulated clinical project management portfolio based on a fictional Phase III diabetes clinical trial conducted across 20 hospital sites in India over an 18-month period.
 
 The project demonstrates practical knowledge of clinical project coordination, study planning, stakeholder management, risk tracking and project reporting.
 
-Project Objectives
+# Project Objectives
 
 - Coordinate activities across 20 clinical trial sites.
 - Monitor study timelines and milestones.
@@ -15,7 +15,7 @@ Project Objectives
 - Support stakeholder communication.
 - Monitor clinical trial documentation and compliance activities.
 
-Project Scope
+# Project Scope
 
 - Project planning and coordination
 - Site selection and activation tracking
@@ -26,14 +26,14 @@ Project Scope
 - Study progress reporting
 - Study closeout coordination
 
-Tools
+# Tools
 
 - Microsoft Excel
 - Microsoft PowerPoint
 - GitHub
 - Project management documentation
 
-Project Deliverables
+# Project Deliverables
 
 1. Project Charter
 2. 18-Month Project Timeline
@@ -43,7 +43,7 @@ Project Deliverables
 6. Stakeholder Communication Plan
 7. Project Status Dashboard
 
-Learning Outcomes
+# Learning Outcomes
 
 - Clinical project coordination
 - Project planning and scheduling
@@ -52,7 +52,8 @@ Learning Outcomes
 - Project progress monitoring
 - Clinical trial operations fundamentals
 
-Disclaimer
+# Disclaimer
 
 This is an independent educational simulation. It does not represent an actual clinical trial, sponsor, CRO or patient data.
-Project Status: In Progress
+
+# Project Status: In Progress
