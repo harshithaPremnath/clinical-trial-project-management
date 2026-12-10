@@ -36,13 +36,19 @@ The simulation covers:
 # Project Deliverables
 
 # | Deliverable| Description
-1| "Clinical Site Activation Tracker" (clinical_site_activation_tracker.xlsx)| Tracks site activation progress and outstanding activities across 20 fictional sites.
-2| "Risk & Issue Register" (clinical_trial_risk_issue_register.xlsx)| Documents project risks, issues, priorities, owners and mitigation actions.
-3| "18-Month Gantt Chart" (phase_iii_clinical_trial_gantt_chart.xlsx)| Illustrates the project schedule, activities, milestones and progress.
-4| "Executive Dashboard" (clinical_trial_executive_dashboard.xlsx)| Presents key project indicators and visual progress summaries.
-5| "Stakeholder Communication Plan" (clinical_trial_stakeholder_communication_plan.xlsx)| Defines stakeholder groups, communication methods, frequency and ownership.
-6| "RACI Matrix" (clinical_trial_raci_matrix.xlsx)| Maps responsibilities across key clinical project activities.
-7| "Project Closure Report" (clinical_trial_project_closure_report.xlsx)| Provides closure checklists, open action tracking, lessons learned and handover documentation.
+# 1| "Clinical Site Activation Tracker" (clinical_site_activation_tracker.xlsx)| Tracks site activation progress and outstanding activities across 20 fictional sites.
+
+# 2| "Risk & Issue Register" (clinical_trial_risk_issue_register.xlsx)| Documents project risks, issues, priorities, owners and mitigation actions.
+
+# 3| "18-Month Gantt Chart" (phase_iii_clinical_trial_gantt_chart.xlsx)| Illustrates the project schedule, activities, milestones and progress.
+
+# 4| "Executive Dashboard" (clinical_trial_executive_dashboard.xlsx)| Presents key project indicators and visual progress summaries.
+
+# 5| "Stakeholder Communication Plan" (clinical_trial_stakeholder_communication_plan.xlsx)| Defines stakeholder groups, communication methods, frequency and ownership.
+
+# 6| "RACI Matrix" (clinical_trial_raci_matrix.xlsx)| Maps responsibilities across key clinical project activities.
+
+# 7| "Project Closure Report" (clinical_trial_project_closure_report.xlsx)| Provides closure checklists, open action tracking, lessons learned and handover documentation.
 
 # Tools Used
 
